@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechFix — Reparación de Computadoras</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">TechFix</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#fallas">Fallas</a></li>
+                <li><a href="#proceso">Proceso</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#contacto" class="btn btn-nav">Contacto</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero" id="inicio">
+        <div class="hero-bg"></div>
+        <div class="container hero-content">
+            <span class="hero-badge">Diagnóstico y reparación profesional</span>
+            <h1>Tu computadora tiene <span class="text-gradient">solución</span></h1>
+            <p class="hero-desc">Identificamos y reparamos cualquier tipo de falla en tu equipo. No importa el problema, nosotros lo resolvemos.</p>
+            <div class="hero-actions">
+                <a href="#fallas" class="btn btn-primary">Ver tipos de fallas</a>
+                <a href="#contacto" class="btn btn-outline">Contáctanos</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">500+</span>
+                    <span class="stat-label">Equipos reparados</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">98%</span>
+                    <span class="stat-label">Clientes satisfechos</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">24h</span>
+                    <span class="stat-label">Tiempo promedio</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fallas -->
+    <section class="section fallas" id="fallas">
+        <div class="container">
+            <span class="section-badge">Lo que reparamos</span>
+            <h2 class="section-title">Tipos de <span class="text-gradient">fallas</span></h2>
+            <p class="section-desc">Cada equipo es diferente y cada falla tiene su origen. Aquí están las más comunes que diagnosticamos y reparamos.</p>
+
+            <div class="fallas-grid">
+                <div class="falla-card">
+                    <div class="falla-icon">🖥️</div>
+                    <h3>Pantalla dañada</h3>
+                    <p>Pantalla rota, líneas en el display, parpadeo, pantalla negra o manchas. Reemplazo y reparación de pantallas LCD/LED.</p>
+                    <ul class="falla-symptoms">
+                        <li>Líneas horizontales o verticales</li>
+                        <li>Pantalla en negro</li>
+                        <li>Manchas o pixeles muertos</li>
+                    </ul>
+                </div>
+
+                <div class="falla-card">
+                    <div class="falla-icon">🔥</div>
+                    <h3>Sobrecalentamiento</h3>
+                    <p>Tu equipo se apaga solo, el ventilador suena fuerte o está demasiado caliente. Limpieza y cambio de pasta térmica.</p>
+                    <ul class="falla-symptoms">
+                        <li>Apagados repentinos</li>
+                        <li>Ventilador ruidoso</li>
+                        <li>Rendimiento lento por calor</li>
+                    </ul>
+                </div>
+
+                <div class="falla-card">
+                    <div class="falla-icon">💾</div>
+                    <h3>Disco duro / SSD</h3>
+                    <p>Disco dañado, lentitud extrema, sistema no arranca o pérdida de datos. Diagnóstico y reemplazo de almacenamiento.</p>
+                    <ul class="falla-symptoms">
+                        <li>Arranque extremadamente lento</li>
+                        <li>Archivos corruptos</li>
+                        <li>Ruidos extraños en el disco</li>
+                    </ul>
+                </div>
+
+                <div class="falla-card">
+                    <div class="falla-icon">🦠</div>
+                    <h3>Virus y malware</h3>
+                    <p>Publicidad excesiva, programas desconocidos, equipo lento o comportamiento extraño. Limpieza profunda del sistema.</p>
+                    <ul class="falla-symptoms">
+                        <li>Pop-ups y publicidad invasiva</li>
+                        <li>Programas que no instalaste</li>
+                        <li>Robo de información</li>
+                    </ul>
+                </div>
+
+                <div class="falla-card">
+                    <div class="falla-icon">🔌</div>
+                    <h3>No enciende</h3>
+                    <p>El equipo no da señales de vida, no carga o se queda en pantalla negra. Diagnóstico de placa madre, fuente y componentes.</p>
+                    <ul class="falla-symptoms">
+                        <li>Sin señal de encendido</li>
+                        <li>Led de carga no funciona</li>
+                        <li>Se apaga inmediatamente</li>
+                    </ul>
+                </div>
+
+                <div class="falla-card">
+                    <div class="falla-icon">⌨️</div>
+                    <h3>Teclado y touchpad</h3>
+                    <p>Teclas que no responden, líquido derramado, touchpad errático o sin funcionar. Reparación y reemplazo.</p>
+                    <ul class="falla-symptoms">
+                        <li>Teclas sin respuesta</li>
+                        <li>Daño por líquidos</li>
+                        <li>Cursor se mueve solo</li>
+                    </ul>
+                </div>
+
+                <div class="falla-card">
+                    <div class="falla-icon">🔋</div>
+                    <h3>Batería agotada</h3>
+                    <p>La batería no retiene carga, se descarga rápido o está hinchada. Reemplazo seguro de batería.</p>
+                    <ul class="falla-symptoms">
+                        <li>Duración muy corta</li>
+                        <li>No carga al 100%</li>
+                        <li>Batería inflada</li>
+                    </ul>
+                </div>
+
+                <div class="falla-card">
+                    <div class="falla-icon">🐌</div>
+                    <h3>Rendimiento lento</h3>
+                    <p>Tu equipo tarda en todo, se congela o las aplicaciones no responden. Optimización, upgrade de RAM y SSD.</p>
+                    <ul class="falla-symptoms">
+                        <li>Tarda minutos en iniciar</li>
+                        <li>Aplicaciones se congelan</li>
+                        <li>Multitarea imposible</li>
+                    </ul>
+                </div>
+
+                <div class="falla-card">
+                    <div class="falla-icon">📡</div>
+                    <h3>WiFi y conectividad</h3>
+                    <p>No detecta redes, se desconecta constantemente, Bluetooth no funciona. Diagnóstico de tarjeta de red.</p>
+                    <ul class="falla-symptoms">
+                        <li>No detecta redes WiFi</li>
+                        <li>Conexión intermitente</li>
+                        <li>Bluetooth no empareja</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proceso -->
+    <section class="section proceso" id="proceso">
+        <div class="container">
+            <span class="section-badge">Cómo trabajamos</span>
+            <h2 class="section-title">Nuestro <span class="text-gradient">proceso</span></h2>
+            <p class="section-desc">Simple, transparente y sin sorpresas.</p>
+
+            <div class="proceso-timeline">
+                <div class="proceso-step">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Diagnóstico</h3>
+                        <p>Revisamos tu equipo a fondo para identificar la falla exacta. Te explicamos qué tiene y por qué pasó.</p>
+                    </div>
+                </div>
+                <div class="proceso-step">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Presupuesto</h3>
+                        <p>Te damos un precio justo y sin costos ocultos antes de hacer cualquier reparación. Tú decides si seguimos.</p>
+                    </div>
+                </div>
+                <div class="proceso-step">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Reparación</h3>
+                        <p>Trabajamos en tu equipo con piezas de calidad. Te mantenemos informado del progreso en todo momento.</p>
+                    </div>
+                </div>
+                <div class="proceso-step">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3>Entrega</h3>
+                        <p>Probamos todo antes de entregarte tu equipo. Si algo no queda bien, lo corregimos sin costo extra.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nosotros -->
+    <section class="section nosotros" id="nosotros">
+        <div class="container">
+            <div class="nosotros-grid">
+                <div class="nosotros-text">
+                    <span class="section-badge">Sobre nosotros</span>
+                    <h2 class="section-title">Pasión por la <span class="text-gradient">tecnología</span></h2>
+                    <p>Somos técnicos especializados en reparación de computadoras de escritorio y laptops. Nos enfocamos en resolver fallas reales, no en venderte cosas que no necesitas.</p>
+                    <p>Cada equipo que llega a nuestras manos recibe un diagnóstico honesto y una reparación de calidad. Creemos que la transparencia y el buen trabajo hablan por sí solos.</p>
+                    <div class="nosotros-features">
+                        <div class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span>Diagnóstico honesto y detallado</span>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span>Piezas de calidad garantizada</span>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span>Precios justos sin sorpresas</span>
+                        </div>
+                        <div class="feature">
+                            <span class="feature-icon">✓</span>
+                            <span>Garantía en cada reparación</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="nosotros-visual">
+                    <div class="visual-card">
+                        <div class="visual-icon">🛠️</div>
+                        <p>Reparamos lo que otros no pueden</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="section contacto" id="contacto">
+        <div class="container">
+            <span class="section-badge">Escríbenos</span>
+            <h2 class="section-title">¿Tu equipo tiene <span class="text-gradient">problemas</span>?</h2>
+            <p class="section-desc">Cuéntanos qué le pasa a tu computadora y te ayudamos.</p>
+
+            <div class="contacto-grid">
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email o teléfono</label>
+                        <input type="text" id="email" name="email" placeholder="correo@ejemplo.com o tu número" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="equipo">Tipo de equipo</label>
+                        <select id="equipo" name="equipo">
+                            <option value="">Selecciona...</option>
+                            <option value="laptop">Laptop</option>
+                            <option value="escritorio">PC de escritorio</option>
+                            <option value="all-in-one">All-in-One</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="problema">Describe la falla</label>
+                        <textarea id="problema" name="problema" rows="4" placeholder="Cuéntanos qué le pasa a tu equipo..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Enviar mensaje</button>
+                </form>
+
+                <div class="contacto-info">
+                    <div class="info-card">
+                        <div class="info-icon">📱</div>
+                        <h4>WhatsApp</h4>
+                        <p>Escríbenos directo por WhatsApp para una respuesta rápida.</p>
+                        <a href="#" class="btn btn-outline btn-sm">Abrir chat</a>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">📍</div>
+                        <h4>Ubicación</h4>
+                        <p>Atendemos de forma presencial. Consulta nuestra dirección.</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">⏰</div>
+                        <h4>Horario</h4>
+                        <p>Lunes a Viernes: 9:00 - 19:00<br>Sábados: 10:00 - 14:00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">⚡</span>
+                        <span class="logo-text">TechFix</span>
+                    </a>
+                    <p>Reparación profesional de computadoras. Diagnóstico honesto, soluciones reales.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Navegación</h4>
+                    <a href="#inicio">Inicio</a>
+                    <a href="#fallas">Fallas</a>
+                    <a href="#proceso">Proceso</a>
+                    <a href="#nosotros">Nosotros</a>
+                    <a href="#contacto">Contacto</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 TechFix. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
